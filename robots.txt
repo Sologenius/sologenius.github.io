@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://sologenius.co.uk/sitemap.xml
